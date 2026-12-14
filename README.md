@@ -8,7 +8,8 @@ Hola, soy Ian Fuentes Bastida, desarrollador junior de Avilés (Asturias) con fo
 
 - Formación en el CIFP Avilés: Sistemas Microinformáticos y Redes (2020-2022), Desarrollo de Aplicaciones Web (2022-2025) y Desarrollo de Aplicaciones Multiplataforma (2025-2026).
 - Prácticas en San Fernando Informática desde el 12 de enero de 2026, con tareas de desarrollo de aplicaciones web y móviles, servicio técnico informático y tratamiento de datos.
-- Actualmente estudio ciberseguridad en Davante.
+- Prácticas anteriores de desarrollo web en CARAC (marzo-junio de 2025) y de sistemas en Avilesina de Servicios Informáticos (marzo-junio de 2022).
+- Actualmente cursando el Máster profesional en ciberseguridad en Davante.
 - Experiencia práctica a través de proyectos académicos y personales en desarrollo web, aplicaciones multiplataforma, interfaces, acceso a datos y sistemas.
 
 ## Tecnologías
@@ -24,13 +25,13 @@ Hola, soy Ian Fuentes Bastida, desarrollador junior de Avilés (Asturias) con fo
 ## Proyectos destacados
 
 - [Práctica final DAM](https://github.com/ianfb37/Practica-final-DAM): videojuego multijugador por turnos con mapa mundial interactivo, desarrollado con Angular y Java Spring Boot.
-- [Proyecto secundario](https://github.com/ianfb37/Proyecto-secundario): proyecto de desarrollo con TypeScript.
-- [IDE-IA](https://github.com/ianfb37/IDE-IA): proyecto de desarrollo con TypeScript.
-- [Calculator FBI](https://github.com/ianfb37/calculatorFBI): aplicación desarrollada con Java.
-- [Pokeapi](https://github.com/ianfb37/Pokeapi): proyecto de desarrollo con TypeScript.
-- [React Native](https://github.com/ianfb37/React-Native): proyecto de desarrollo móvil con React Native y TypeScript.
+- [IDE-IA](https://github.com/ianfb37/IDE-IA): entorno de desarrollo con asistencia de IA local, editor Monaco, terminal integrada y agentes especializados (TypeScript, React y Node.js).
+- [Proyecto secundario](https://github.com/ianfb37/Proyecto-secundario): aplicación Angular con backend y servidor de sockets.
+- [Joomla](https://github.com/ianfb37/joomla): aplicación con Joomla, PHP y MySQL.
+- [Calculator FBI](https://github.com/ianfb37/calculatorFBI): aplicación de calculadora en Java con Gradle.
+- [React Native](https://github.com/ianfb37/React-Native): primer proyecto de desarrollo móvil con React Native y TypeScript.
 
-En mis repositorios también hay prácticas y ejercicios de desarrollo de interfaces, acceso a datos, programación de servicios y procesos, PHP, Joomla y diseño web.
+En mis repositorios también hay prácticas y ejercicios de desarrollo de interfaces, acceso a datos, programación de servicios y procesos, PHP, Angular y diseño web.
 
 ## Contacto
 
