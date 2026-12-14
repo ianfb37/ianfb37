@@ -1,82 +1,39 @@
-<h1 align="center">¡Hola! 👋 Soy Ian Fuentes</h1>
-<h3 align="center">Un apasionado desarrollador de paginas web y de aplicacion multiplataforma de asturias</h3>
+# Ian Fuentes Bastida
 
+**Desarrollador web y multiplataforma junior | Avilés, Asturias**
 
+Hola, soy Ian Fuentes Bastida, desarrollador junior de Avilés (Asturias) con formación en sistemas, desarrollo web y desarrollo multiplataforma. Me interesan el desarrollo de aplicaciones, los sistemas y la ciberseguridad, y busco seguir creciendo profesionalmente en estos ámbitos.
 
----
+## Sobre mí
 
-### 🚀 Sobre mí
-- 🔭 Actualmente trabajo en **[PSP]**
-- 🌱 Aprendiendo **Angular**
-- 💬 Pregúntame sobre **Tus tecnologías favoritas**
-- 📫 Cómo contactarme: **ianfuentes2003@gmail.com**
+- Formación en el CIFP Avilés: Sistemas Microinformáticos y Redes (2020-2022), Desarrollo de Aplicaciones Web (2022-2025) y Desarrollo de Aplicaciones Multiplataforma (2025-2026).
+- Prácticas en San Fernando Informática desde el 12 de enero de 2026, con tareas de desarrollo de aplicaciones web y móviles, servicio técnico informático y tratamiento de datos.
+- Actualmente estudio ciberseguridad en Davante.
+- Experiencia práctica a través de proyectos académicos y personales en desarrollo web, aplicaciones multiplataforma, interfaces, acceso a datos y sistemas.
 
----
+## Tecnologías
 
-### 🛠️ Tecnologías y Herramientas
+**Desarrollo:** Java, Spring Boot, JavaScript, TypeScript, React, React Native, Angular, Node.js, PHP, Laravel, Python, C#/.NET, HTML5 y CSS3.
 
-<p align="center">
-  <!-- Lenguajes de programación -->
- <!-- Lenguajes -->
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="Java" />
-<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
+**Bases de datos:** MySQL y MongoDB.
 
-<!-- Frontend & Mobile -->
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
-<img src="https://img.shields.io/badge/TSX-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TSX" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-<img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
+**Sistemas y redes:** Linux, Windows, TCP/IP, DNS y DHCP.
 
-<!-- Backend & Tools -->
-<img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-<img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-<img src="https://img.shields.io/badge/Joomla-5091CD?style=for-the-badge&logo=joomla&logoColor=white" alt="Joomla" />
+**Herramientas y otros:** Git, Docker y Joomla.
 
-  
-  <!-- Herramientas -->
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-</p>
+## Proyectos destacados
 
----
+- [Práctica final DAM](https://github.com/ianfb37/Practica-final-DAM): videojuego multijugador por turnos con mapa mundial interactivo, desarrollado con Angular y Java Spring Boot.
+- [Proyecto secundario](https://github.com/ianfb37/Proyecto-secundario): proyecto de desarrollo con TypeScript.
+- [IDE-IA](https://github.com/ianfb37/IDE-IA): proyecto de desarrollo con TypeScript.
+- [Calculator FBI](https://github.com/ianfb37/calculatorFBI): aplicación desarrollada con Java.
+- [Pokeapi](https://github.com/ianfb37/Pokeapi): proyecto de desarrollo con TypeScript.
+- [React Native](https://github.com/ianfb37/React-Native): proyecto de desarrollo móvil con React Native y TypeScript.
 
-### 📊 Estadísticas de GitHub
+En mis repositorios también hay prácticas y ejercicios de desarrollo de interfaces, acceso a datos, programación de servicios y procesos, PHP, Joomla y diseño web.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ianfb37&layout=compact&theme=radical" alt="Lenguajes más usados" />
-</p>
+## Contacto
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ianfb37&theme=radical" alt="Racha de GitHub" />
-</p>
-
----
-
-### 📫 Conécta conmigo
-
-<p align="center">
-  <a href="https://linkedin.com/in/ianfb-b68757349">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  
-</p>
-
----
-
-
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=tu-usuario&label=Profile%20views&color=0e75b6&style=flat" alt="ianfb37" /> 
-</p>
-
-<p align="center">
-  ⭐️ Hecho con ❤️ y mucho café ☕
-</p>
+- LinkedIn: [Ian Fuentes Bastida](https://www.linkedin.com/in/ian-fuentes-bastida-b68757349/)
+- Correo electrónico: [ianfuentes2003@gmail.com](mailto:ianfuentes2003@gmail.com)
+- GitHub: [@ianfb37](https://github.com/ianfb37)
