@@ -20,7 +20,7 @@ Hola, soy Ian Fuentes Bastida, desarrollador junior de Avilés (Asturias) con fo
 
 **Sistemas y redes:** Linux, Windows, TCP/IP, DNS y DHCP.
 
-**Herramientas y otros:** Git, Docker y Joomla.
+**Herramientas y otros:** Git, Docker, AWS y Joomla.
 
 ## Proyectos destacados
 
